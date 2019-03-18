@@ -1,4 +1,5 @@
 ## SELAMAT DATANG DI WIKI
+![Logo.jpg](https://drive.google.com/file/d/1aUMCFFkbXU_-nUKcY2xGiuFBneBajz8M/view?usp=drivesdk)
 ---
 
 `apa yang membuat kamu binggung...?  Coba upload Aplikasi yang sudah kamu buat. Jika sudah siap mari langsung masuk`
